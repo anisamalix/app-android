@@ -1,0 +1,37 @@
+<resources>
+  <string name="app_name">Шиномонтаж</string>
+  <string name="main_screen">Главная</string>
+  <string name="create_request">Создать заявку</string>
+  <string name="statistics">Статистика</string>
+  <string name="client_name">Имя клиента</string>
+  <string name="phone">Телефон</string>
+  <string name="car_model">Модель авто</string>
+  <string name="description">Описание</string>
+  <string name="select_date">Выбрать дату</string>
+  <string name="select_time">Выбрать время</string>
+  <string name="send">Отправить</string>
+  <string name="save_changes">Сохранить изменения</string>
+  <string name="total_requests">Всего заявок</string>
+  <string name="in_progress">В работе</string>
+  <string name="completed">Выполнено</string>
+  <string name="paint_request">Заявка на покраску</string>
+  <string name="desired_color">Желаемый цвет</string>
+  <string name="paint_date">Дата покраски</string>
+  <string name="all_requests">Все заявки</string>
+  <string name="paint_requests">Покраска</string>
+  <string name="tire_requests">Шиномонтаж</string>
+  <string name="sort">Сортировка</string>
+  <string name="edit">Редактировать</string>
+  <string name="delete">Удалить</string>
+  <string name="status">Статус</string>
+  <string name="mark_completed">Отметить выполненным</string>
+  <string name="active_requests">Активные заявки</string>
+  <string name="completed_requests">Завершённые заявки</string>
+  <string name="sort_date_desc">По дате (новые)</string>
+  <string name="sort_date_asc">По дате (старые)</string>
+  <string name="sort_name">По имени</string>
+  <string name="request_type">Тип заявки</string>
+  <string name="tire_service">Шиномонтаж</string>
+  <string name="paint_service">Покраска</string>
+
+</resources>

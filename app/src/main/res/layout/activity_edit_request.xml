@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:fitsSystemWindows="true"
+  android:background="@color/gray_light">
+
+  <ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="80dp"
+    android:clipToPadding="false">
+
+    <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:padding="20dp">
+
+      <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="0dp"
+        app:strokeWidth="1dp"
+        app:strokeColor="#E0E0E0">
+
+
+        <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical"
+          android:padding="20dp">
+
+          <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/edit"
+            android:textSize="24sp"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+          <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            style="@style/InputField">
+
+            <com.google.android.material.textfield.TextInputEditText
+              android:id="@+id/et_client_name"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:hint="@string/client_name"/>
+
+          </com.google.android.material.textfield.TextInputLayout>
+
+          <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            style="@style/InputField">
+
+            <com.google.android.material.textfield.TextInputEditText
+              android:id="@+id/et_phone"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:hint="@string/phone"
+              android:inputType="phone"/>
+
+          </com.google.android.material.textfield.TextInputLayout>
+
+          <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            style="@style/InputField">
+
+            <com.google.android.material.textfield.TextInputEditText
+              android:id="@+id/et_car_model"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:hint="@string/car_model"/>
+
+          </com.google.android.material.textfield.TextInputLayout>
+
+          <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            style="@style/InputField">
+
+            <com.google.android.material.textfield.TextInputEditText
+              android:id="@+id/et_description"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:hint="@string/description"
+              android:minLines="3"
+              android:gravity="top"/>
+
+          </com.google.android.material.textfield.TextInputLayout>
+
+          <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_select_date"
+              android:layout_width="0dp"
+              android:layout_height="wrap_content"
+              android:layout_weight="1"
+              android:text="@string/select_date"
+              app:icon="@drawable/ic_calendar"
+              style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+              app:strokeColor="@color/primary_color"
+              android:textColor="@color/primary_color"
+              app:cornerRadius="24dp"
+              android:layout_marginEnd="8dp"
+              android:textAllCaps="false"/>
+
+            <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_select_time"
+              android:layout_width="0dp"
+              android:layout_height="wrap_content"
+              android:layout_weight="1"
+              android:text="@string/select_time"
+              app:icon="@drawable/ic_time"
+              style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+              app:strokeColor="@color/primary_color"
+              android:textColor="@color/primary_color"
+              app:cornerRadius="24dp"
+              android:layout_marginStart="8dp"
+              android:textAllCaps="false"/>
+
+          </LinearLayout>
+
+          <TextView
+            android:id="@+id/tv_selected_datetime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="16dp"/>
+
+          <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_mark_completed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/mark_completed"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            app:strokeColor="@color/status_completed"
+            android:textColor="@color/status_completed"
+            app:cornerRadius="24dp"
+            android:layout_marginBottom="16dp"
+            android:textAllCaps="false"/>
+
+          <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_save"
+              android:layout_width="0dp"
+              android:layout_height="60dp"
+              android:layout_weight="1"
+              android:text="@string/save_changes"
+              style="@style/RoundedButton"
+              android:layout_marginEnd="8dp"/>
+
+            <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_delete"
+              android:layout_width="0dp"
+              android:layout_height="60dp"
+              android:layout_weight="1"
+              android:text="@string/delete"
+              style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+              app:strokeColor="#F44336"
+              android:textColor="#F44336"
+              app:cornerRadius="24dp"
+              android:layout_marginStart="8dp"
+              android:textAllCaps="false"/>
+
+          </LinearLayout>
+
+        </LinearLayout>
+
+      </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+  </ScrollView>
+
+  <com.google.android.material.bottomnavigation.BottomNavigationView
+    android:id="@+id/bottom_navigation"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:background="@color/white"
+    app:elevation="8dp"
+    app:itemIconTint="@color/primary_color"
+    app:itemTextColor="@color/primary_color"
+    app:menu="@menu/bottom_nav_menu"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
